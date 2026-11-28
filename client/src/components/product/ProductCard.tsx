@@ -72,10 +72,15 @@ export default function ProductCard({ product }: ProductCardProps) {
               NEW
             </span>
           )}
-          <img 
-            src={product.imageUrl} 
-            alt={product.name} 
+          <img
+            src={product.imageUrl}
+            alt={product.name}
+            loading="lazy"
+            decoding="async"
             className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            onError={(event) => {
+              event.currentTarget.style.visibility = "hidden";
+            }}
           />
           <button 
             onClick={handleToggleFavorite}
