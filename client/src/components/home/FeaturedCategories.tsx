@@ -30,10 +30,15 @@ export default function FeaturedCategories() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
         {featuredCategories.map((category) => (
           <div key={category.id} className="relative overflow-hidden rounded-lg group h-80">
-            <img 
-              src={category.imageUrl} 
-              alt={category.name} 
+            <img
+              src={category.imageUrl}
+              alt={category.name}
+              loading="lazy"
+              decoding="async"
               className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              onError={(event) => {
+                event.currentTarget.style.visibility = "hidden";
+              }}
             />
             <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent flex flex-col justify-end p-6">
               <h3 className="text-2xl font-serif font-bold text-white mb-2">{category.name}</h3>
