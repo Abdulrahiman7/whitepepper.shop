@@ -22,16 +22,16 @@ export default function Footer() {
             </h3>
             <p className="text-white/80 mb-6">Premium spices sourced directly from the hills of Coorg, Karnataka. Bringing authentic flavors to your kitchen since 2018.</p>
             <div className="flex space-x-4">
-              <a href="#" className="text-white hover:text-amber-500 transition duration-200">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-amber-500 transition duration-200">
                 <Facebook size={20} />
               </a>
-              <a href="#" className="text-white hover:text-amber-500 transition duration-200">
+              <a href="https://www.instagram.com/whitepepper.shop" target="_blank" rel="noopener noreferrer" className="text-white hover:text-amber-500 transition duration-200">
                 <Instagram size={20} />
               </a>
-              <a href="#" className="text-white hover:text-amber-500 transition duration-200">
+              <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-amber-500 transition duration-200">
                 <Twitter size={20} />
               </a>
-              <a href="#" className="text-white hover:text-amber-500 transition duration-200">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" className="text-white hover:text-amber-500 transition duration-200">
                 <Linkedin size={20} />
               </a>
             </div>
