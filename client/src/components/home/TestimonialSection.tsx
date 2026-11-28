@@ -97,10 +97,15 @@ export default function TestimonialSection() {
                 <p className="text-gray-700 mb-6 italic">"{testimonial.comment}"</p>
                 <div className="flex items-center">
                   <div className="w-12 h-12 rounded-full overflow-hidden mr-4">
-                    <img 
-                      src={testimonial.profileImageUrl} 
-                      alt={testimonial.customerName} 
+                    <img
+                      src={testimonial.profileImageUrl}
+                      alt={testimonial.customerName}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover"
+                      onError={(event) => {
+                        event.currentTarget.style.visibility = "hidden";
+                      }}
                     />
                   </div>
                   <div>
