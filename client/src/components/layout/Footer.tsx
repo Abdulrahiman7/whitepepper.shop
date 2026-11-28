@@ -18,7 +18,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <h3 className="font-serif text-2xl font-bold mb-6">
-              <span className="text-amber-500">Whit</span>Pepper<span className="text-xs font-sans align-top">.shop</span>
+              <span className="text-amber-500">White</span>Pepper<span className="text-xs font-sans align-top">.shop</span>
             </h3>
             <p className="text-white/80 mb-6">Premium spices sourced directly from the hills of Coorg, Karnataka. Bringing authentic flavors to your kitchen since 2018.</p>
             <div className="flex space-x-4">
