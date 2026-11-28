@@ -38,10 +38,15 @@ export default function InstagramFeed() {
             rel="noopener noreferrer"
             className="block overflow-hidden rounded-lg group relative"
           >
-            <img 
-              src={post.imageUrl} 
-              alt="Instagram post" 
+            <img
+              src={post.imageUrl}
+              alt="Instagram post"
+              loading="lazy"
+              decoding="async"
               className="w-full h-64 object-cover group-hover:scale-110 transition duration-500"
+              onError={(event) => {
+                event.currentTarget.style.visibility = "hidden";
+              }}
             />
             <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/30 transition duration-300 flex items-center justify-center">
               <Instagram className="text-white text-2xl opacity-0 group-hover:opacity-100 transition duration-300" size={24} />
