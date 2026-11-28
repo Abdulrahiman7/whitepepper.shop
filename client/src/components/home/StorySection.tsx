@@ -12,7 +12,7 @@ export default function StorySection() {
               Nestled in the misty hills of Coorg, Karnataka, our spice estates have been cultivating the finest spices for generations. The unique microclimate, rich soil, and traditional farming practices come together to create spices of unparalleled quality and flavor.
             </p>
             <p className="text-white/90 mb-8">
-              Every WhitPepper product embodies our commitment to sustainable farming, fair trade practices, and preserving the traditional methods that have been passed down through generations of spice farmers in the region.
+              Every WhitePepper product embodies our commitment to sustainable farming, fair trade practices, and preserving the traditional methods that have been passed down through generations of spice farmers in the region.
             </p>
             <Link href="/about">
               <Button className="bg-white text-primary hover:bg-amber-500 font-medium px-8 py-6">
