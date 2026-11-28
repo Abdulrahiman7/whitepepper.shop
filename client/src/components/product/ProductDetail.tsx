@@ -109,10 +109,14 @@ export default function ProductDetail({ slug }: ProductDetailProps) {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
         {/* Product Image */}
         <div className="rounded-lg overflow-hidden shadow-md">
-          <img 
-            src={product.imageUrl} 
-            alt={product.name} 
+          <img
+            src={product.imageUrl}
+            alt={product.name}
+            decoding="async"
             className="w-full h-full object-cover"
+            onError={(event) => {
+              event.currentTarget.style.visibility = "hidden";
+            }}
           />
         </div>
         
