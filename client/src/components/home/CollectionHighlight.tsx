@@ -32,10 +32,15 @@ export default function CollectionHighlight() {
         {featuredCollections.map((collection) => (
           <div key={collection.id} className="bg-[#F9F5F0] rounded-lg overflow-hidden flex flex-col md:flex-row shadow-md">
             <div className="md:w-1/2 overflow-hidden">
-              <img 
-                src={collection.imageUrl} 
-                alt={collection.name} 
+              <img
+                src={collection.imageUrl}
+                alt={collection.name}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover"
+                onError={(event) => {
+                  event.currentTarget.style.visibility = "hidden";
+                }}
               />
             </div>
             <div className="md:w-1/2 p-6 flex flex-col justify-center">
